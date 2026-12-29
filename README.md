@@ -6,11 +6,13 @@ It does **not** contain application source code. GitHub may still attach a “So
 
 ## Downloads
 
-Free builds, when published, appear on the [latest Release](https://github.com/leixlabs/monosub-releases/releases/latest).
+- [macOS (Apple Silicon)](https://github.com/leixlabs/monosub-releases/releases/latest/download/MonoSub-macOS-arm64.dmg)
+- [Windows 11 (x64)](https://github.com/leixlabs/monosub-releases/releases/latest/download/MonoSub-Windows-x64-setup.exe)
+- [Latest release notes and checksums](https://github.com/leixlabs/monosub-releases/releases/latest)
 
-There is no published installer on this repository yet. The current free downloads are the [Mac App Store](https://apps.apple.com/us/app/monosub/id6829689694) and the [Microsoft Store](https://apps.microsoft.com/detail/9P6WTCCRQTVW). A direct Pro license is sold separately at [checkout.leix.dev/p/monosub-pro](https://checkout.leix.dev/p/monosub-pro).
+MonoSub is also available on the [Mac App Store](https://apps.apple.com/us/app/monosub/id6829689694) and the [Microsoft Store](https://apps.microsoft.com/detail/9P6WTCCRQTVW). The [direct Pro license](https://checkout.leix.dev/p/monosub-pro) is available separately.
 
-When a direct macOS disk image is published, this page will link it with a stable filename so the `…/releases/latest/download/…` URL stays valid.
+MonoSub uses FFmpeg under the LGPL. The source links for the bundled versions are in the latest release notes.
 
 Website: [monosub.leix.dev](https://monosub.leix.dev)
 
